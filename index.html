@@ -2355,5 +2355,18 @@ window.calculateBillTotalsV30 = function(partAProfessional, clerkage, partBFilin
 };
 </script>
 
+<section id="medha-draft-panel" hidden style="margin-top:12px;padding:10px;border:1px solid #334;">
+  <div class="f-title">MEDHA Draft Queue (Review Only)</div>
+  <input class="f-input" id="medha-draft-api" type="url" placeholder="https://medha.example.trycloudflare.com" style="margin-bottom:6px;">
+  <input class="f-input" id="medha-draft-token" type="password" autocomplete="off" placeholder="Device token (in-memory)" style="margin-bottom:6px;">
+  <textarea class="f-input" id="medha-draft-json" rows="4" placeholder='{"client_name":"...","matter_ref":"LC/2026/104","currency":"INR","items":[{"description":"Drafting","amount":5000,"quantity":1}]}'></textarea>
+  <div style="display:flex;gap:6px;margin-top:6px;">
+    <button class="tb-btn" type="button" id="btn-stage-medha-draft">Stage JSON</button>
+    <button class="tb-btn tb-primary" type="button" id="btn-fetch-medha-draft">Pull Draft</button>
+  </div>
+  <div class="f-hint" id="medha-draft-status"></div>
+  <div id="medha-draft-list"></div>
+</section>
+<script src="assets/js/lex-bills-medha-draft.js" defer></script>
 </body>
 </html>
